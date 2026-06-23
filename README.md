@@ -35,6 +35,6 @@
 
 📫 Connect with me
 
-LinkedIn: https://linkedin.com/in/your-linkedin
+LinkedIn: www.linkedin.com/in/amar-jayswal-700783257
 
-Email: yourmail@gmail.com
+Email: amarjaiswal870@gmail.com
